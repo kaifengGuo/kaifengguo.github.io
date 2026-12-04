@@ -39,7 +39,6 @@ redirect_from:
       <h3><a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">Hierarchical Residual Policy Optimization for Generative Recommendations</a></h3>
       <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yiming Yang, Jingtong Gao, Guolei Zeng, Fukang Yang, Yukang Liang, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
       <p class="publication__description">A post-training framework that turns item-level feedback into dense, token-aligned residual credits for semantic-ID generative recommenders.</p>
-      <p class="publication__description">In May 2026, Kuaishou fully deployed an HRPO-trained retrieval policy across multiple in-app advertising scenarios. In the first week after rollout, the retrieval channel averaged <strong>over 5 million ad impressions per day</strong>.</p>
       <div class="publication__links">
         <a href="https://arxiv.org/abs/2608.00750">Paper</a>
         <a href="https://github.com/Applied-Machine-Learning-Lab/KDD2026-HRPO">Code</a>
@@ -61,6 +60,26 @@ redirect_from:
       </div>
     </div>
   </article>
+</section>
+
+<section class="academic-section" id="deployments">
+  <h2><span class="section-emoji" aria-hidden="true">🚀</span> Production Deployments</h2>
+  <div class="history-list">
+    <article class="publication">
+      <div class="history-entry__header">
+        <h3><a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">HRPO</a></h3>
+        <span class="history-entry__date">Kuaishou · <time datetime="2026-05">May 2026</time></span>
+      </div>
+      <p class="publication__description">Fully deployed across multiple in-app advertising scenarios, averaging <strong>over 5 million ad impressions per day</strong> in the first week.</p>
+    </article>
+    <article class="publication">
+      <div class="history-entry__header">
+        <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">S2T-PO</a></h3>
+        <span class="history-entry__date">Kuaishou · <time datetime="2026-09">September 2026</time></span>
+      </div>
+      <p class="publication__description">Fully deployed across multiple advertising scenarios, handling <strong>over 300 million ad retrieval requests per day</strong>.</p>
+    </article>
+  </div>
 </section>
 
 <section class="academic-section" id="education">
