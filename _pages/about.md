@@ -80,6 +80,13 @@ redirect_from:
       </div>
       <p class="publication__description">Fully deployed across multiple advertising scenarios, S2T-PO handles <strong>over 300 million ad retrieval requests per day</strong> on ad inventory with <strong>daily ad spend exceeding RMB 10 million</strong>.</p>
     </article>
+    <article class="publication">
+      <div class="history-entry__header">
+        <h3>RGB</h3>
+        <span class="history-entry__date">Kuaishou · <time datetime="2026-08">August 2026</time></span>
+      </div>
+      <p class="publication__description">Fully deployed for automated bidding in one segment of Kuaishou’s local-services advertising business. In the three weeks following rollout, the segment recorded <strong>over 4 billion ad impressions</strong> and <strong>more than RMB 70 million in ad spend</strong>.</p>
+    </article>
   </div>
 </section>
 
