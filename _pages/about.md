@@ -70,22 +70,30 @@ redirect_from:
         <h3><a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">HRPO</a></h3>
         <span class="history-entry__date">Kuaishou</span>
       </div>
-      <p class="publication__description"><strong>In-app advertising (<time datetime="2026-05">May 2026</time>).</strong> HRPO was fully deployed across multiple in-app advertising scenarios. The deployment averaged <strong>over 5 million ad impressions per day</strong>.</p>
-      <p class="publication__description"><strong>E-commerce (<time datetime="2026-10">October 2026</time>).</strong> HRPO was fully deployed in Kuaishou’s e-commerce recommendation system. The deployment averaged <strong>over 35 million page impressions</strong>, <strong>over 400,000 paid orders</strong>, and <strong>over RMB 15 million in GMV</strong> per day.</p>
+      <div class="history-entry__header publication__description">
+        <strong>In-app advertising</strong>
+        <time class="history-entry__date" datetime="2026-05">May 2026</time>
+      </div>
+      <p class="publication__description">HRPO was fully deployed across multiple in-app advertising scenarios. The deployment averaged <strong>over 5 million ad impressions per day</strong>.</p>
+      <div class="history-entry__header publication__description">
+        <strong>E-commerce</strong>
+        <time class="history-entry__date" datetime="2026-10">October 2026</time>
+      </div>
+      <p class="publication__description">HRPO was fully deployed in Kuaishou’s e-commerce recommendation system. The deployment averaged <strong>over 35 million page impressions</strong>, <strong>over 400,000 paid orders</strong>, and <strong>over RMB 15 million in GMV</strong> per day.</p>
     </article>
     <article class="publication">
       <div class="history-entry__header">
         <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">S2T-PO</a></h3>
         <span class="history-entry__date">Kuaishou · <time datetime="2026-09">September 2026</time></span>
       </div>
-      <p class="publication__description">Fully deployed across multiple advertising scenarios, S2T-PO handles <strong>over 300 million ad retrieval requests per day</strong> on ad inventory with <strong>daily ad spend exceeding RMB 10 million</strong>.</p>
+      <p class="publication__description">S2T-PO was fully deployed across multiple advertising scenarios. The deployment served <strong>over 300 million ad retrieval requests per day</strong> on ad inventory with <strong>daily ad spend exceeding RMB 10 million</strong>.</p>
     </article>
     <article class="publication">
       <div class="history-entry__header">
         <h3>RGB</h3>
         <span class="history-entry__date">Kuaishou · <time datetime="2026-08">August 2026</time></span>
       </div>
-      <p class="publication__description">Fully deployed for automated bidding in one segment of Kuaishou’s local-services advertising business. In the three weeks following rollout, the segment recorded <strong>over 4 billion ad impressions</strong> and <strong>more than RMB 70 million in ad spend</strong>.</p>
+      <p class="publication__description">RGB was fully deployed for automated bidding in one segment of Kuaishou’s local-services advertising business. The deployment recorded <strong>over 4 billion ad impressions</strong> and <strong>more than RMB 70 million in ad spend</strong> in the three weeks following rollout.</p>
     </article>
   </div>
 </section>
