@@ -70,14 +70,14 @@ redirect_from:
         <h3><a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">HRPO</a></h3>
         <span class="history-entry__date">Kuaishou · <time datetime="2026-05">May 2026</time></span>
       </div>
-      <p class="publication__description">Fully deployed across multiple in-app advertising scenarios, averaging <strong>over 5 million ad impressions per day</strong> in the first week.</p>
+      <p class="publication__description">Following full deployment across multiple in-app advertising scenarios, HRPO averaged <strong>over 5 million ad impressions per day</strong>.</p>
     </article>
     <article class="publication">
       <div class="history-entry__header">
         <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">S2T-PO</a></h3>
         <span class="history-entry__date">Kuaishou · <time datetime="2026-09">September 2026</time></span>
       </div>
-      <p class="publication__description">Fully deployed across multiple advertising scenarios, handling <strong>over 300 million ad retrieval requests per day</strong>.</p>
+      <p class="publication__description">Fully deployed across multiple advertising scenarios, S2T-PO handles <strong>over 300 million ad retrieval requests per day</strong> on ad inventory with <strong>daily ad spend exceeding RMB 10 million</strong>.</p>
     </article>
   </div>
 </section>
