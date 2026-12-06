@@ -93,7 +93,7 @@ redirect_from:
         <h3>RGB</h3>
         <span class="history-entry__date">Kuaishou · <time datetime="2026-08">August 2026</time></span>
       </div>
-      <p class="publication__description">RGB was fully deployed for automated bidding in one segment of Kuaishou’s local-services advertising business. The deployment recorded <strong>over 4 billion ad impressions</strong> and <strong>more than RMB 70 million in ad spend</strong> in the three weeks following rollout.</p>
+      <p class="publication__description">RGB was fully deployed for automated bidding in a segment of Kuaishou’s local-services advertising business. In the first month, the segment recorded <strong>over 6 billion ad impressions</strong> and <strong>over RMB 100 million in ad spend</strong>.</p>
     </article>
   </div>
 </section>
