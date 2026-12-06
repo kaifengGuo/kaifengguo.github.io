@@ -70,8 +70,8 @@ redirect_from:
         <h3><a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">HRPO</a></h3>
         <span class="history-entry__date">Kuaishou</span>
       </div>
-      <p class="publication__description"><strong>In-app advertising (<time datetime="2026-05">May 2026</time>).</strong> Following full deployment across multiple in-app advertising scenarios, HRPO averaged <strong>over 5 million ad impressions per day</strong>.</p>
-      <p class="publication__description"><strong>E-commerce (<time datetime="2026-10">October 2026</time>).</strong> HRPO was fully deployed in Kuaishou’s e-commerce recommendation system. In the first full week after rollout, daily averages in the deployment segment exceeded <strong>35 million page impressions</strong>, <strong>400,000 paid orders</strong>, and <strong>RMB 15 million in GMV</strong>.</p>
+      <p class="publication__description"><strong>In-app advertising (<time datetime="2026-05">May 2026</time>).</strong> HRPO was fully deployed across multiple in-app advertising scenarios. The deployment averaged <strong>over 5 million ad impressions per day</strong>.</p>
+      <p class="publication__description"><strong>E-commerce (<time datetime="2026-10">October 2026</time>).</strong> HRPO was fully deployed in Kuaishou’s e-commerce recommendation system. The deployment averaged <strong>over 35 million page impressions</strong>, <strong>over 400,000 paid orders</strong>, and <strong>over RMB 15 million in GMV</strong> per day.</p>
     </article>
     <article class="publication">
       <div class="history-entry__header">
