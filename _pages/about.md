@@ -23,6 +23,7 @@ redirect_from:
   <ul class="news-list">
     <li><time datetime="2026-11">2026.11</time><span>🎉 Our paper <a href="https://openreview.net/forum?id=CNZYyuXUJu"><strong>From Sessions to Tokens</strong></a> is accepted to <strong>KDD 2027 Research Track</strong>! <a href="https://github.com/Applied-Machine-Learning-Lab/KDD2027-S2TPO">Code <span aria-hidden="true">↗</span></a></span></li>
     <li><time datetime="2026-05">2026.05</time><span>🎉 Our paper <a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}"><strong>HRPO</strong></a> is accepted to <strong>KDD 2026 Research Track</strong>! <a href="https://arxiv.org/abs/2608.00750">Paper <span aria-hidden="true">↗</span></a> <a href="https://github.com/Applied-Machine-Learning-Lab/KDD2026-HRPO">Code <span aria-hidden="true">↗</span></a></span></li>
+    <li><time datetime="2026-03">2026.03</time><span>🏆 Our CityU–Kuaishou collaboration was named <a href="https://mp.weixin.qq.com/s/DwKtynzSfsYErgtdWuYOpQ"><strong>Kuaishou Outstanding Research Collaboration Project</strong></a>, the only project to receive this distinction among 38.</span></li>
     <li><time datetime="2026-01">2026.01</time><span>I started my PhD in Data Science at <strong>City University of Hong Kong</strong>.</span></li>
     <li><time datetime="2025-10">2025.10</time><span>I joined <strong>Kuaishou</strong> in Beijing as an algorithm intern.</span></li>
   </ul>
@@ -37,7 +38,7 @@ redirect_from:
     <article class="publication">
       <span class="publication__venue">KDD 2027 · Research Track</span>
       <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation</a></h3>
-      <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yu Rong, Yukang Liang, Jingtong Gao, Wenlin Zhang, Xialong Liu, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
+      <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yu Rong, Yukang Liang, Jingtong Gao, Wenlin Zhang, Xiaolong Liu, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
     </article>
     <article class="publication">
       <span class="publication__venue">KDD 2026 · Research Track</span>
