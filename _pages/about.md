@@ -33,33 +33,18 @@ redirect_from:
     <h2><span class="section-emoji" aria-hidden="true">📝</span> Publications</h2>
     <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
   </div>
-  <article class="publication">
-    <div class="publication__body">
+  <div class="history-list">
+    <article class="publication">
+      <span class="publication__venue">KDD 2027 · Research Track</span>
+      <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation</a></h3>
+      <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yu Rong, Yukang Liang, Jingtong Gao, Wenlin Zhang, Xialong Liu, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
+    </article>
+    <article class="publication">
       <span class="publication__venue">KDD 2026 · Research Track</span>
       <h3><a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">Hierarchical Residual Policy Optimization for Generative Recommendations</a></h3>
       <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yiming Yang, Jingtong Gao, Guolei Zeng, Fukang Yang, Yukang Liang, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
-      <p class="publication__description">A post-training framework that turns item-level feedback into dense, token-aligned residual credits for semantic-ID generative recommenders.</p>
-      <div class="publication__links">
-        <a href="https://arxiv.org/abs/2608.00750">Paper</a>
-        <a href="https://github.com/Applied-Machine-Learning-Lab/KDD2026-HRPO">Code</a>
-        <a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}">Details <span aria-hidden="true">↗</span></a>
-        <a href="{{ '/files/hrpo-kdd2026.bib' | relative_url }}" download>Download BibTeX</a>
-        <details class="citation">
-          <summary>BibTeX</summary>
-          <div class="citation__body">
-            <button type="button" data-copy-citation hidden>Copy citation</button>
-            <span role="status" aria-live="polite"></span>
-            <pre>@inproceedings{guo2026hrpo,
-  title = {Hierarchical Residual Policy Optimization for Generative Recommendations},
-  author = {Guo, Kaifeng and Yang, Yiming and Gao, Jingtong and Zeng, Guolei and Yang, Fukang and Liang, Yukang and Jiang, Peng and Cai, Qingpeng and Zhao, Xiangyu},
-  booktitle = {KDD 2026 Research Track},
-  year = {2026}
-}</pre>
-          </div>
-        </details>
-      </div>
-    </div>
-  </article>
+    </article>
+  </div>
 </section>
 
 <section class="academic-section" id="deployments">
