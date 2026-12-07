@@ -3,7 +3,7 @@ layout: academic
 permalink: /
 title: "Kaifeng Guo"
 author_profile: true
-excerpt: "PhD student in Data Science at City University of Hong Kong, working on large language models and recommender systems."
+excerpt: "PhD student in Data Science at City University of Hong Kong, working on recommender systems."
 redirect_from: 
   - /about/
   - /about.html
@@ -14,7 +14,7 @@ redirect_from:
   <h1><span class="section-emoji" aria-hidden="true">☀️</span> About Me</h1>
   <p>Hi, I am <strong>Kaifeng Guo</strong>, a PhD student in Data Science at <a href="https://www.cityu.edu.hk/">City University of Hong Kong</a>, advised by <a href="https://zhaoxyai.github.io/">Prof. Xiangyu Zhao</a> in the <a href="https://aml-cityu.github.io/">Applied Machine Learning Lab</a>. I started my PhD in January 2026.</p>
   <p>Previously, I received my bachelor's degree from <a href="https://www.fzu.edu.cn/">Fuzhou University</a> in 2025. I have been an algorithm intern at <strong>Kuaishou</strong>, Beijing, since October 2025.</p>
-  <p class="research-interests"><strong>Research interests:</strong> Large Language Models, Recommender Systems, and Practical Machine Learning. I am interested in building robust and efficient machine learning systems for real-world applications.</p>
+  <p class="research-interests"><strong>Research interests:</strong> Recommender Systems and Practical Machine Learning. I am interested in building robust and efficient machine learning systems for real-world applications.</p>
   <p class="inline-links"><a href="mailto:{{ site.author.email }}"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg> Get in touch</a></p>
 </section>
 
