@@ -38,7 +38,7 @@ redirect_from:
     <article class="publication">
       <span class="publication__venue">KDD 2027 · Research Track</span>
       <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation</a></h3>
-      <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yu Rong, Yukang Liang, Jingtong Gao, Wenlin Zhang, Xiaolong Liu, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
+      <p class="publication__authors"><strong>Kaifeng Guo</strong>, Yu Rong, Yukang Liang, Jingtong Gao, Wenlin Zhang, Xialong Liu, Peng Jiang, Qingpeng Cai, and Xiangyu Zhao.</p>
     </article>
     <article class="publication">
       <span class="publication__venue">KDD 2026 · Research Track</span>
