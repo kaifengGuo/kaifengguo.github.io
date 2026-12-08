@@ -119,5 +119,5 @@ redirect_from:
 <section class="academic-section" id="contact">
   <h2><span class="section-emoji" aria-hidden="true">✉️</span> Contact</h2>
   <p>The best way to reach me is by email at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.</p>
-  <p class="inline-links"><a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a><a href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a><a href="{{ site.author.orcid }}">ORCID <span aria-hidden="true">↗</span></a><a href="https://www.kaggle.com/{{ site.author.kaggle }}">Kaggle <span aria-hidden="true">↗</span></a></p>
+  <p class="inline-links"><a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a><a href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://www.kaggle.com/{{ site.author.kaggle }}">Kaggle <span aria-hidden="true">↗</span></a></p>
 </section>
