@@ -32,7 +32,7 @@ redirect_from:
 <section class="academic-section" id="publications">
   <div class="section-heading">
     <h2><span class="section-emoji" aria-hidden="true">📝</span> Publications</h2>
-    <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">↗</span></a>
+    <a href="{{ site.author.googlescholar | escape }}">All publications <span aria-hidden="true">↗</span></a>
   </div>
   <div class="history-list">
     <article class="publication">
