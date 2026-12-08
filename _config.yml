@@ -38,7 +38,6 @@ author:
   googlescholar    : "https://scholar.google.com.sg/citations?user=0ZpWu1IAAAAJ&hl=zh-CN&authuser=1"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/0009-0004-2484-1004"
   semantic         : # URL
   pubmed           : # URL
   researchgate     : # URL
@@ -151,7 +150,6 @@ social:
     - "https://kaifengguo.github.io"
     - "https://github.com/kaifengguo"
     - "https://scholar.google.com.sg/citations?user=0ZpWu1IAAAAJ&hl=zh-CN&authuser=1"
-    - "https://orcid.org/0009-0004-2484-1004"
 
 
 # Analytics
