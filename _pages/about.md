@@ -22,7 +22,7 @@ redirect_from:
     <li><time datetime="2026-12">2026.12</time><span>CityU–Kuaishou generative ads project named <strong>2025 Outstanding Research Collaboration Project</strong>.</span></li>
     <li><time datetime="2026-11">2026.11</time><span>🎉 <a href="https://openreview.net/forum?id=CNZYyuXUJu"><strong>From Sessions to Tokens</strong></a> accepted to <strong>KDD 2027 Research Track</strong>. <a href="https://github.com/Applied-Machine-Learning-Lab/KDD2027-S2TPO">Code <span aria-hidden="true">↗</span></a></span></li>
     <li><time datetime="2026-05">2026.05</time><span>🎉 <a href="{{ '/publication/2026-05-16-hrpo-kdd2026/' | relative_url }}"><strong>HRPO</strong></a> accepted to <strong>KDD 2026 Research Track</strong>. <a href="https://arxiv.org/abs/2608.00750">Paper <span aria-hidden="true">↗</span></a> <a href="https://github.com/Applied-Machine-Learning-Lab/KDD2026-HRPO">Code <span aria-hidden="true">↗</span></a></span></li>
-    <li><time datetime="2026-03">2026.03</time><span>🏆 CityU–Kuaishou project named <strong>Outstanding Research Collaboration Project (1/38)</strong>. <a href="https://mp.weixin.qq.com/s/DwKtynzSfsYErgtdWuYOpQ">Announcement <span aria-hidden="true">↗</span></a></span></li>
+    <li><time datetime="2026-03">2026.03</time><span>🏆 <strong>Kuaishou Outstanding Research Collaboration Project (1/38)</strong>. <a href="https://mp.weixin.qq.com/s/DwKtynzSfsYErgtdWuYOpQ">Announcement <span aria-hidden="true">↗</span></a></span></li>
     <li><time datetime="2026-01">2026.01</time><span>I started my PhD in Data Science at <strong>City University of Hong Kong</strong>.</span></li>
     <li><time datetime="2025-10">2025.10</time><span>I joined <strong>Kuaishou</strong> in Beijing as an algorithm intern.</span></li>
   </ul>
