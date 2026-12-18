@@ -71,7 +71,7 @@ redirect_from:
         <h3><a href="https://openreview.net/forum?id=CNZYyuXUJu">S2T-PO</a></h3>
         <span class="history-entry__date">Kuaishou · <time datetime="2026-09">September 2026</time></span>
       </div>
-      <p class="publication__description">S2T-PO was fully deployed across multiple advertising scenarios. The deployment served <strong>over 300 million ad retrieval requests per day</strong> on ad inventory with <strong>daily ad spend exceeding RMB 10 million</strong>.</p>
+      <p class="publication__description">S2T-PO was fully deployed across multiple in-app advertising scenarios, including short dramas, mini-games, and online novels. The deployment served <strong>over 300 million ad retrieval requests per day</strong> on ad inventory with <strong>daily ad spend exceeding RMB 10 million</strong>.</p>
     </article>
     <article class="publication">
       <div class="history-entry__header">
